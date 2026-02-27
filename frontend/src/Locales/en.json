@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "KrishiSetu",
+    "subtitle": "Empowering farmers with AI-driven disease detection and a complete agricultural marketplace.",
+    "cropAdvice": "Crop Advice",
+    "marketplace": "Marketplace",
+    "uploadDetect": "Upload & Detect",
+    "uploadDesc": "Snap a photo, get instant disease diagnosis.",
+    "shopProducts": "Shop Products",
+    "shopDesc": "Seeds, fertilizers, tools at best prices.",
+    "languages": "12+ Languages",
+    "langDesc": "Use the platform in your mother tongue.",
+    "login": "Login",
+    "register": "Register"
+  },
+  "advice": {
+    "title": "Crop Disease Detection",
+    "description": "Upload a clear photo of the affected crop. Our AI will identify the disease and suggest solutions in your language.",
+    "uploadPrompt": "Click to upload or drag and drop",
+    "uploadHint": "PNG, JPG up to 10MB",
+    "detect": "Detect Disease",
+    "analyzing": "Analyzing...",
+    "resultTitle": "Detection Result",
+    "disease": "Disease",
+    "confidence": "Confidence",
+    "solution": "Solution",
+    "prevention": "Prevention",
+    "uploadAnother": "Upload Another Image",
+    "backHome": "Back to Home"
+  },
+  "marketplace": {
+    "title": "Krishi Bazaar",
+    "searchPlaceholder": "Search products...",
+    "cart": "Cart",
+    "categories": {
+      "all": "All",
+      "seeds": "Seeds",
+      "fertilizers": "Fertilizers",
+      "pesticides": "Pesticides",
+      "equipment": "Equipment",
+      "irrigation": "Irrigation"
+    },
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "addToCart": "Add to Cart",
+    "noProducts": "No products found.",
+    "backHome": "Back to Home"
+  },
+  "common": {
+    "language": "Language"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "home": {
+    "title": "कृषि सेतु",
+    "subtitle": "किसानों को AI-आधारित रोग पहचान और संपूर्ण कृषि बाज़ार से सशक्त बनाना।",
+    "cropAdvice": "फसल सलाह",
+    "marketplace": "बाज़ार",
+    "uploadDetect": "अपलोड करें और पहचानें",
+    "uploadDesc": "फोटो खींचें, तुरंत रोग निदान पाएं।",
+    "shopProducts": "उत्पाद खरीदें",
+    "shopDesc": "बीज, उर्वरक, उपकरण सर्वोत्तम दरों पर।",
+    "languages": "12+ भाषाएं",
+    "langDesc": "अपनी मातृभाषा में प्लेटफॉर्म का उपयोग करें।",
+    "login": "लॉगिन",
+    "register": "रजिस्टर"
+  },
+  "advice": {
+    "title": "फसल रोग पहचान",
+    "description": "प्रभावित फसल की स्पष्ट फोटो अपलोड करें। हमारा AI रोग की पहचान करेगा और आपकी भाषा में समाधान सुझाएगा।",
+    "uploadPrompt": "अपलोड करने के लिए क्लिक करें या खींचें और छोड़ें",
+    "uploadHint": "PNG, JPG अधिकतम 10MB",
+    "detect": "रोग पहचानें",
+    "analyzing": "विश्लेषण हो रहा है...",
+    "resultTitle": "परिणाम",
+    "disease": "रोग",
+    "confidence": "विश्वसनीयता",
+    "solution": "समाधान",
+    "prevention": "रोकथाम",
+    "uploadAnother": "दूसरी फोटो अपलोड करें",
+    "backHome": "होम पर वापस"
+  },
+  "marketplace": {
+    "title": "कृषि बाज़ार",
+    "searchPlaceholder": "उत्पाद खोजें...",
+    "cart": "कार्ट",
+    "categories": {
+      "all": "सभी",
+      "seeds": "बीज",
+      "fertilizers": "उर्वरक",
+      "pesticides": "कीटनाशक",
+      "equipment": "उपकरण",
+      "irrigation": "सिंचाई"
+    },
+    "inStock": "स्टॉक में",
+    "outOfStock": "स्टॉक से बाहर",
+    "addToCart": "कार्ट में डालें",
+    "noProducts": "कोई उत्पाद नहीं मिला।",
+    "backHome": "होम पर वापस"
+  },
+  "common": {
+    "language": "भाषा"
+  }
+}
